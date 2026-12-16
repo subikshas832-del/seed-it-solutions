@@ -1,6 +1,6 @@
 {
   "version": "2.0.0",
-  "lastSynced": "2026-12-16T09:04:38.660Z",
+  "lastSynced": "2026-12-16T09:07:54.642Z",
   "problems": {
     "Q0.1": {
       "questionId": "Q0.1",
@@ -39,6 +39,25 @@
         "python3"
       ],
       "lastSolvedAt": "2026-12-16T09:04:38.660Z"
+    },
+    "Q0.3": {
+      "questionId": "Q0.3",
+      "title": "Print Percent Symbols",
+      "slug": "basic-level-0-datatypes-3",
+      "category": "Math",
+      "difficulty": "Beginner",
+      "level": 1,
+      "qbCategory": "CCD",
+      "tags": [
+        ".c",
+        "programming"
+      ],
+      "isCourseProblem": false,
+      "folderPath": "Problems/Level-1/Math/Q0.3-print-percent-symbols",
+      "languages": [
+        "python3"
+      ],
+      "lastSolvedAt": "2026-12-16T09:07:54.642Z"
     }
   },
   "projects": {}
