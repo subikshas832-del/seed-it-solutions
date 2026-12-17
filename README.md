@@ -15,6 +15,7 @@ Automated problem solving portfolio & level-by-level algorithmic tracks synced f
 
 | Date | Problem | Level | Category | Difficulty | Language | Solution |
 | :--- | :--- | :---: | :--- | :---: | :---: | :---: |
+| 2026-12-17 | [Q0.7 - Print Float with 3 Decimals](./Problems/Level-1/General/Q0.7-print-float-with-3-decimals) | Level 1 | General | `Easy` | python | [View](./Problems/Level-1/General/Q0.7-print-float-with-3-decimals) |
 | 2026-12-17 | [Q0.12 - Product of Two Integers](./Problems/Level-1/General/Q0.12-product-of-two-integers) | Level 1 | General | `Easy` | python | [View](./Problems/Level-1/General/Q0.12-product-of-two-integers) |
 | 2026-12-17 | [Q0.10 - Check Odd or Even Number](./Problems/Level-1/General/Q0.10-check-odd-or-even-number) | Level 1 | General | `Easy` | python | [View](./Problems/Level-1/General/Q0.10-check-odd-or-even-number) |
 | 2026-12-17 | [Q0.9 - Print Integer with Explicit Sign](./Problems/Level-1/General/Q0.9-print-integer-with-explicit-sign) | Level 1 | General | `Easy` | python | [View](./Problems/Level-1/General/Q0.9-print-integer-with-explicit-sign) |
@@ -22,7 +23,6 @@ Automated problem solving portfolio & level-by-level algorithmic tracks synced f
 | 2026-12-17 | [Q0.2 - Print Newline Escape Sequence](./Problems/Level-1/General/Q0.2-print-newline-escape-sequence) | Level 1 | General | `Easy` | python | [View](./Problems/Level-1/General/Q0.2-print-newline-escape-sequence) |
 | 2026-12-17 | [Q0.5 - Read and Print Integer](./Problems/Level-1/General/Q0.5-read-and-print-integer) | Level 1 | General | `Easy` | python | [View](./Problems/Level-1/General/Q0.5-read-and-print-integer) |
 | 2026-12-16 | [Q0.11 - Sum of Two Integers](./Problems/Level-1/General/Q0.11-sum-of-two-integers) | Level 1 | General | `Easy` | python | [View](./Problems/Level-1/General/Q0.11-sum-of-two-integers) |
-| 2026-12-16 | [Q0.7 - Print Float with 3 Decimals](./Problems/Level-1/General/Q0.7-print-float-with-3-decimals) | Level 1 | General | `Easy` | python | [View](./Problems/Level-1/General/Q0.7-print-float-with-3-decimals) |
 | 2026-12-16 | [Q0.4 - Print Literal Backslash](./Problems/Level-1/Math/Q0.4-print-literal-backslash) | Level 1 | Math | `Beginner` | code | [View](./Problems/Level-1/Math/Q0.4-print-literal-backslash) |
 | 2026-12-16 | [Q0.1 - Print Formatted Welcome Message](./Problems/Level-1/Math/Q0.1-print-formatted-welcome-message) | Level 1 | Math | `Beginner` | code | [View](./Problems/Level-1/Math/Q0.1-print-formatted-welcome-message) |
 
