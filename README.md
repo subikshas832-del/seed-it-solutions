@@ -15,10 +15,10 @@ Automated problem solving portfolio & level-by-level algorithmic tracks synced f
 
 | Date | Problem | Level | Category | Difficulty | Language | Solution |
 | :--- | :--- | :---: | :--- | :---: | :---: | :---: |
+| 2026-12-18 | [Q0.18 - Format Float with Variable Precision](./Problems/Level-1/General/Q0.18-format-float-with-variable-precision) | Level 1 | General | `Easy` | python | [View](./Problems/Level-1/General/Q0.18-format-float-with-variable-precision) |
 | 2026-12-18 | [Q0.14 - ASCII Code to Character](./Problems/Level-1/General/Q0.14-ascii-code-to-character) | Level 1 | General | `Easy` | python | [View](./Problems/Level-1/General/Q0.14-ascii-code-to-character) |
 | 2026-12-18 | [Q0.15 - Float to Integer Truncation](./Problems/Level-1/General/Q0.15-float-to-integer-truncation) | Level 1 | General | `Easy` | python | [View](./Problems/Level-1/General/Q0.15-float-to-integer-truncation) |
 | 2026-12-18 | [Q0.20 - Print Newline Escape Literal](./Problems/Level-1/General/Q0.20-print-newline-escape-literal) | Level 1 | General | `Easy` | python | [View](./Problems/Level-1/General/Q0.20-print-newline-escape-literal) |
-| 2026-12-18 | [Q0.18 - Format Float with Variable Precision](./Problems/Level-1/General/Q0.18-format-float-with-variable-precision) | Level 1 | General | `Easy` | python | [View](./Problems/Level-1/General/Q0.18-format-float-with-variable-precision) |
 | 2026-12-18 | [Q0.13 - Area of a Circle](./Problems/Level-1/Math/Q0.13-area-of-a-circle) | Level 1 | Math | `Beginner` | code | [View](./Problems/Level-1/Math/Q0.13-area-of-a-circle) |
 | 2026-12-18 | [Q0.12 - Product of Two Integers](./Problems/Level-1/Math/Q0.12-product-of-two-integers) | Level 1 | Math | `Beginner` | code | [View](./Problems/Level-1/Math/Q0.12-product-of-two-integers) |
 | 2026-12-18 | [Q0.10 - Check Odd or Even Number](./Problems/Level-1/Math/Q0.10-check-odd-or-even-number) | Level 1 | Math | `Beginner` | code | [View](./Problems/Level-1/Math/Q0.10-check-odd-or-even-number) |
