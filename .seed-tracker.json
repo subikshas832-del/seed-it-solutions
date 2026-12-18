@@ -283,7 +283,7 @@
         "python"
       ],
       "folderPath": "Problems/Level-1/General/Q0.20-print-newline-escape-literal",
-      "lastSolvedAt": "2026-12-18T13:12:48.160Z"
+      "lastSolvedAt": "2026-12-18T14:07:10.078Z"
     },
     "Q0.22": {
       "questionId": "Q0.22",
@@ -326,5 +326,5 @@
     }
   },
   "projects": {},
-  "lastSynced": "2026-12-18T14:07:04.964Z"
+  "lastSynced": "2026-12-18T14:07:10.078Z"
 }
