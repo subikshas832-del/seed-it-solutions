@@ -297,8 +297,21 @@
       ],
       "folderPath": "Problems/Level-1/General/Q0.22-print-float-in-scientific-notation",
       "lastSolvedAt": "2026-12-18T13:12:53.601Z"
+    },
+    "Q0.21": {
+      "questionId": "Q0.21",
+      "title": "Format Two Numbers with Width Padding",
+      "level": 1,
+      "category": "General",
+      "difficulty": "Easy",
+      "language": "python",
+      "languages": [
+        "python"
+      ],
+      "folderPath": "Problems/Level-1/General/Q0.21-format-two-numbers-with-width-padding",
+      "lastSolvedAt": "2026-12-18T13:13:54.585Z"
     }
   },
   "projects": {},
-  "lastSynced": "2026-12-18T13:12:53.601Z"
+  "lastSynced": "2026-12-18T13:13:54.585Z"
 }
