@@ -15,9 +15,9 @@ Automated problem solving portfolio & level-by-level algorithmic tracks synced f
 
 | Date | Problem | Level | Category | Difficulty | Language | Solution |
 | :--- | :--- | :---: | :--- | :---: | :---: | :---: |
+| 2026-12-19 | [Q0.29 - Sort Three Integers](./Problems/Level-1/General/Q0.29-sort-three-integers) | Level 1 | General | `Easy` | python | [View](./Problems/Level-1/General/Q0.29-sort-three-integers) |
 | 2026-12-19 | [Q0.32 - Odd or Even Parity Check](./Problems/Level-1/General/Q0.32-odd-or-even-parity-check) | Level 1 | General | `Easy` | python | [View](./Problems/Level-1/General/Q0.32-odd-or-even-parity-check) |
 | 2026-12-19 | [Q0.28 - Maximum of Three Numbers using Ternary](./Problems/Level-1/General/Q0.28-maximum-of-three-numbers-using-ternary) | Level 1 | General | `Easy` | python | [View](./Problems/Level-1/General/Q0.28-maximum-of-three-numbers-using-ternary) |
-| 2026-12-18 | [Q0.29 - Sort Three Integers](./Problems/Level-1/General/Q0.29-sort-three-integers) | Level 1 | General | `Easy` | python | [View](./Problems/Level-1/General/Q0.29-sort-three-integers) |
 | 2026-12-18 | [Q0.45 - Check Vowel or Consonant](./Problems/Level-1/General/Q0.45-check-vowel-or-consonant) | Level 1 | General | `Easy` | python | [View](./Problems/Level-1/General/Q0.45-check-vowel-or-consonant) |
 | 2026-12-18 | [Q0.22 - Print Float in Scientific Notation](./Problems/Level-1/General/Q0.22-print-float-in-scientific-notation) | Level 1 | General | `Easy` | python | [View](./Problems/Level-1/General/Q0.22-print-float-in-scientific-notation) |
 | 2026-12-18 | [Q0.20 - Print Newline Escape Literal](./Problems/Level-1/General/Q0.20-print-newline-escape-literal) | Level 1 | General | `Easy` | python | [View](./Problems/Level-1/General/Q0.20-print-newline-escape-literal) |
